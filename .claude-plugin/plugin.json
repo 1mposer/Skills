@@ -1,6 +1,6 @@
 {
   "name": "1mposer-skills",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "All skills in github.com/1mposer/Skills.",
   "repository": "https://github.com/1mposer/Skills",
   "skills": [
@@ -13,6 +13,7 @@
     "./obsidian-vault",
     "./phone-gestures",
     "./readability-friction",
+    "./web-taste",
     "./zoom-out"
   ]
 }
