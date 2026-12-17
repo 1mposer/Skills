@@ -1,6 +1,6 @@
 ---
 name: web-video-export
-description: Export, compress and embed video so it looks sharp and stays tiny — the ProRes-master → ffmpeg → VP9 WebM + HEVC MP4 (+ optional AV1) pipeline, with a ready encode script and the <video> markup. Use this whenever any video is being exported, rendered, converted, compressed, re-encoded, resized, optimized or added to a website or app — hero videos, background loops, product clips, scroll-scrubbed animations, screen recordings, After Effects/Premiere/Final Cut/DaVinci/Figma/Rive/Unicorn Studio exports, ".mov is too big", "make this mp4 smaller", "the video makes my site slow", webm, mp4, HEVC, H.265, VP9, AV1 or ffmpeg — even when the user doesn't say "web" or "compress".
+description: Export, compress and embed video so it looks sharp and stays tiny — the ProRes-master → ffmpeg → VP9 WebM + HEVC MP4 (+ optional AV1) pipeline, with a ready encode script and the HTML video markup. Use this whenever any video is being exported, rendered, converted, compressed, re-encoded, resized, optimized or added to a website or app — hero videos, background loops, product clips, scroll-scrubbed animations, screen recordings, After Effects/Premiere/Final Cut/DaVinci/Figma/Rive/Unicorn Studio exports, ".mov is too big", "make this mp4 smaller", "the video makes my site slow", webm, mp4, HEVC, H.265, VP9, AV1 or ffmpeg — even when the user doesn't say "web" or "compress".
 ---
 
 # Web video export
