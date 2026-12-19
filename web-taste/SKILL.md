@@ -13,6 +13,8 @@ He should not have to point out basic craft one item at a time. Before showing h
 
 Take colour, type and shape from the product's own identity (its app, its icon, its existing theme files), not from a generic palette. Apply that identity uniformly: one system across the whole page, the same accent meaning the same thing everywhere.
 
+**Yaas Gold is `#D8A13C`.** Every gold, ochre or amber in any of his websites is exactly this colour, never a near match. Every website gets the Yaas Gold test: copy `scripts/check-yaas-gold.py` from this skill into the site's `scripts/` folder, wire it as the site's test (`"test": "python3 scripts/check-yaas-gold.py"`), and run it before the build (`"build": "npm test && ..."`) so a wrong gold stops the build. It fails on any gold-looking colour in the source that is not `#D8A13C`. Run it before showing him work.
+
 He does not reach for blue. Do not choose a blue-led palette on your own; use blue only where the product's identity already contains it.
 
 Why: a page that borrows a stock dark-blue-and-green look reads as machine-made. Uniformity is what makes it feel like one product.
@@ -63,6 +65,7 @@ Ask before producing a set of design variations. One extra variation alongside y
 - Nothing overlaps. Two elements sharing the same space is a defect. Credits and attributions go in the footer, not over the artwork.
 - The tab shows the product's logo on a transparent background and a short title (the product name only).
 - Plain words in anything he will read or operate. No unlabelled controls, no internal jargon.
+- Never mark the current page, selection or focus with a glowing golden dot. Mark it with a faint, thin glowing line instead (for example under the current menu title). Menu titles sit freely and faintly, with no pill or box around them.
 
 ## Checklist before showing him work
 
@@ -74,6 +77,7 @@ Run through this yourself; he expects these without being told.
 - First paint does not wait on a slow third party.
 - Resizing does not jank; nothing heavy runs every frame that only needs to run on change.
 - No leftover debug text, placeholder labels or dead code on screen.
+- The Yaas Gold test (`scripts/check-yaas-gold.py`) is in the site, wired into its test and build, and passes.
 - You have looked at it in a browser, not just read the code.
 
 Then tell him plainly what you verified and what you could not.
