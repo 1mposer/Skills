@@ -1,9 +1,10 @@
 {
   "name": "1mposer-skills",
-  "version": "1.8.1",
+  "version": "1.9.0",
   "description": "All skills in github.com/1mposer/Skills.",
   "repository": "https://github.com/1mposer/Skills",
   "skills": [
+    "./app-store-connect",
     "./apple-fluid-motion",
     "./code-loop",
     "./create-skill",
